@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Responsive to-do app with localStorage."><title>TaskFlow — To-Do App</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><main class="app-shell">
+<header class="app-header"><p class="eyebrow">YOUR DAILY SPACE</p><h1>Task<span>Flow</span></h1><p class="subtitle">Small steps. Real progress.</p></header>
+<section class="todo-panel" aria-labelledby="tasks-heading">
+<form id="task-form" class="task-form"><label class="visually-hidden" for="task-input">Add a task</label><input id="task-input" name="task" type="text" maxlength="180" placeholder="What needs to get done?" autocomplete="off" required><button type="submit" aria-label="Add task">+</button></form>
+<div class="list-heading"><h2 id="tasks-heading">Your tasks</h2><span id="task-count" class="count" aria-live="polite">0 tasks</span></div>
+<ul id="task-list" class="task-list" aria-label="To-do tasks"></ul><p id="empty-state" class="empty-state">You’re all clear. Add a task to get started ✨</p>
+<footer class="panel-footer"><span id="remaining-count">0 left to do</span><button id="clear-completed" class="text-button" type="button">Clear completed</button></footer>
+</section><p class="privacy-note">◈ Your tasks stay in this browser using localStorage.</p></main></body></html>
